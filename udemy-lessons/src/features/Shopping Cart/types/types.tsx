@@ -8,3 +8,16 @@ export type Product = {
   rating: number;
   image: string;
 };
+
+export type ProviderProps = { children: React.ReactNode };
+export type ProductContextType = {
+  products: any[];
+  loading: boolean;
+  error: string | null;
+};
+
+export type CartContextType = {
+  cart: any[];
+  addToCart: (product: Product) => void;
+};
+export type CartItem = Product & { qty: number };
