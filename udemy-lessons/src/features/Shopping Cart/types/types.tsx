@@ -19,5 +19,7 @@ export type ProductContextType = {
 export type CartContextType = {
   cart: any[];
   addToCart: (product: Product) => void;
+  removeFromCart: (id: string) => void;
+  clearCart: () => void;
 };
 export type CartItem = Product & { qty: number };
